@@ -1,0 +1,25 @@
+{
+    "name": "Natalie Hensley",
+    "age": 62,
+    "address": {
+        "street": "Valdez Circles",
+        "city": "Johnburgh",
+        "state": "Connecticut",
+        "zip": "16084"
+    },
+    "contact": {
+        "phone": "+1-375-263-5738",
+        "servicePhone": "800896237"
+    },
+    "birthday": "1963-21-12",
+    "ip": "214.123.26.92",
+    "foo": "bar",
+    "profile": {
+        "about": "Fact exist but onto something week. So four benefit commercial.\nTruth dinner represent movement material last expect gun. Actually available paper hit. Yet both case despite.",
+        "bio": "Word me floor he.\nBook wear article exist style exactly somebody hundred. Travel expect great hit college agent professor. Maybe occur stand collection."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
