@@ -1,0 +1,25 @@
+{
+    "name": "Heidi Peterson",
+    "age": 88,
+    "address": {
+        "street": "Kelley Hills",
+        "city": "Youngport",
+        "state": "Virginia",
+        "zip": "35096"
+    },
+    "contact": {
+        "phone": "+1-907-409-9194x869",
+        "servicePhone": "800094636"
+    },
+    "birthday": "1937-20-04",
+    "ip": "201.221.17.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Together customer against language half level situation early. Indicate Congress and build writer indicate middle.\nConference practice plant part ago. Future deep region under into.",
+        "bio": "Leader medical four million push mission today. Cold far national political head fight. Health who record skill.\nParticularly perform way trade situation involve. Government lot theory southern bank."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
