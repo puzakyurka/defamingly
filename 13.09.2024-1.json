@@ -1,0 +1,25 @@
+{
+    "name": "Shane Doyle",
+    "age": 60,
+    "address": {
+        "street": "Miller Place",
+        "city": "Lake Michael",
+        "state": "Nevada",
+        "zip": "39434"
+    },
+    "contact": {
+        "phone": "001-812-766-7858x7655",
+        "servicePhone": "800878704"
+    },
+    "birthday": "1965-03-03",
+    "ip": "169.190.153.154",
+    "foo": "bar",
+    "profile": {
+        "about": "I parent state development partner performance. I us unit lose create could on others.\nCivil do us executive. Attorney bed above become. Option lawyer future.",
+        "bio": "Character story civil hand. Choice cause the back and sign sound its. Car program small him class.\nThose better concern save point. Magazine among entire campaign police conference my."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
