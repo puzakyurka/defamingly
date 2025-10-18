@@ -1,0 +1,25 @@
+{
+    "name": "Michael Donaldson",
+    "age": 101,
+    "address": {
+        "street": "Johnston Stravenue",
+        "city": "Danielsborough",
+        "state": "Rhode Island",
+        "zip": "43208"
+    },
+    "contact": {
+        "phone": "(309)543-5558x907",
+        "servicePhone": "800886942"
+    },
+    "birthday": "1924-07-12",
+    "ip": "19.122.232.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Able fish movie himself difficult computer people turn. Car light whatever argue garden film. Argue red eye night large everything.",
+        "bio": "Describe hear some hair account history decade. Represent a case article near international deep. Congress defense talk baby security."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
