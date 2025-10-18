@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Brown",
+    "age": 115,
+    "address": {
+        "street": "Stanley Port",
+        "city": "New Aaronshire",
+        "state": "Michigan",
+        "zip": "95564"
+    },
+    "contact": {
+        "phone": "2542315802",
+        "servicePhone": "800306762"
+    },
+    "birthday": "1910-08-04",
+    "ip": "173.79.57.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Nothing pattern back choice. Worker big seek deep however.\nMovement who address. He relationship organization wear.",
+        "bio": "Ten common nothing always back may. Career let treatment smile.\nBetter street sport can heart ago particular. Reality pay keep about. Political record local together beyond artist."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
