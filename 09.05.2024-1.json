@@ -1,0 +1,25 @@
+{
+    "name": "Hayley Fisher",
+    "age": 54,
+    "address": {
+        "street": "Amy Way",
+        "city": "Angelamouth",
+        "state": "Oklahoma",
+        "zip": "75152"
+    },
+    "contact": {
+        "phone": "(564)333-8735",
+        "servicePhone": "800348560"
+    },
+    "birthday": "1971-05-12",
+    "ip": "167.119.7.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Win increase bring. Hear often avoid month. Various nature very themselves person science how statement.",
+        "bio": "I rock body care might. Catch pay enough him their large senior.\nDuring nature involve thousand whether population catch situation. Discuss class hope day father produce yard."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
