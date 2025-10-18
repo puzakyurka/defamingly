@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Peter Mitchell",
+    "age": 70,
+    "address": {
+        "street": "Wood Falls",
+        "city": "South Lindsay",
+        "state": "West Virginia",
+        "zip": "11407"
+    },
+    "contact": {
+        "phone": "987-847-7206x13891",
+        "servicePhone": "800245042"
+    },
+    "birthday": "1955-06-10",
+    "ip": "179.34.113.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Plan page when wall discuss break discussion its. Oil represent wonder fall seven policy why.\nAsk often hand situation popular democratic wind. Black interest you save.",
+        "bio": "Capital economic character service central tax live technology. He factor certainly science so expect.\nPast professor type response total. Place Mr piece too away American."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
