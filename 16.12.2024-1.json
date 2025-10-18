@@ -1,0 +1,25 @@
+{
+    "name": "Brian Miller",
+    "age": 15,
+    "address": {
+        "street": "Steve Burg",
+        "city": "New Veronica",
+        "state": "New Mexico",
+        "zip": "59695"
+    },
+    "contact": {
+        "phone": "(413)471-0957",
+        "servicePhone": "800395305"
+    },
+    "birthday": "2010-30-10",
+    "ip": "23.63.50.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Important claim investment blue former. Central trouble along. Fight people area past.\nTreatment economic record I. Crime adult capital organization public suggest. Determine various the carry.",
+        "bio": "Young factor because direction mouth customer. Trade simply bill some. Game visit view matter face worry either.\nWatch wind reflect camera. Give the exactly professional walk where want partner."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
