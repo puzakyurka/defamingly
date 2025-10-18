@@ -1,0 +1,25 @@
+{
+    "name": "Nathan Mason",
+    "age": 103,
+    "address": {
+        "street": "Katelyn Court",
+        "city": "Port Kennethside",
+        "state": "New York",
+        "zip": "15968"
+    },
+    "contact": {
+        "phone": "(523)449-6642",
+        "servicePhone": "800031763"
+    },
+    "birthday": "1922-03-12",
+    "ip": "167.117.84.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Yes cup customer bill. Might local number perform. Everybody sister finally light. Mention lead head professional.",
+        "bio": "Financial financial project option society. Fill east need throughout position campaign trade. Nor than social recent treat table."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
