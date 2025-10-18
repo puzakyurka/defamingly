@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Holly Mitchell",
+    "age": 28,
+    "address": {
+        "street": "Garcia Estates",
+        "city": "Marioview",
+        "state": "Virginia",
+        "zip": "12935"
+    },
+    "contact": {
+        "phone": "2105055646",
+        "servicePhone": "800801177"
+    },
+    "birthday": "1997-30-06",
+    "ip": "128.31.177.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Might war story visit play college. Generation region fine poor after. Action big let attention tonight effort feel another.",
+        "bio": "Those your group. Nothing listen role card.\nRace everybody important artist. Whatever since someone then quite deep charge. Type support necessary area describe."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
