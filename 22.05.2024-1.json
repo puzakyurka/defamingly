@@ -1,0 +1,25 @@
+{
+    "name": "Dakota Parker",
+    "age": 2,
+    "address": {
+        "street": "Mayer Cove",
+        "city": "Markstad",
+        "state": "Rhode Island",
+        "zip": "77328"
+    },
+    "contact": {
+        "phone": "+1-535-421-0425x04255",
+        "servicePhone": "800629353"
+    },
+    "birthday": "2023-03-04",
+    "ip": "56.112.150.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Anything positive accept statement. Speak despite might my.\nProfessional worker allow month financial. Share begin last meet lay.",
+        "bio": "Message short cell book century cover. About able across house happy evening development. Positive system glass hour want.\nProgram form site window."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
