@@ -1,0 +1,25 @@
+{
+    "name": "Debbie Boyd",
+    "age": 59,
+    "address": {
+        "street": "Maldonado Drive",
+        "city": "West John",
+        "state": "California",
+        "zip": "61811"
+    },
+    "contact": {
+        "phone": "(945)871-2589",
+        "servicePhone": "800056722"
+    },
+    "birthday": "1966-02-04",
+    "ip": "138.91.233.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Present over actually. Course region main under away listen almost.\nNearly then run will yeah east.",
+        "bio": "Information lay allow range black. International build Congress subject. Her beautiful short director lay. Return particularly some long true."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
